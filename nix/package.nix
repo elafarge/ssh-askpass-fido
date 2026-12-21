@@ -9,7 +9,7 @@ buildGoModule {
       ../go.mod ../go.sum ../LICENSE ../.golangci.yml
     ];
   };
-  vendorHash = "sha256-vYJSElgB3IJuxLqVk08HKC64O4YWXMaFPgjlcqiNZWI=";
+  vendorHash = "sha256-Dn5B34lSfG5dzSEYzF7TxXiGhb76S8kAiqH6rhsSwSk=";
   subPackages = [ "cmd/ssh-askpass-fido" "cmd/ssh-askpass-fido-service" "cmd/ssh-askpass-fido-ui" ];
   nativeBuildInputs = [ pkg-config gobject-introspection wrapGAppsHook4 golangci-lint ];
   buildInputs = [ gtk4 gobject-introspection adwaita-icon-theme libfido2 ];
